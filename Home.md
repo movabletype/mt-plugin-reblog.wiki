@@ -1,1 +1,1 @@
-Welcome to the mt-plugin-reblog wiki!
+Reblog is a Movable Type plugin that parses Atom and RSS feeds and transforms feed entries into MT entries. Imports can be run either manually or in the background using run-periodic-tasks.
