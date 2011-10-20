@@ -15,3 +15,4 @@ Enhancements to update frequencies and hierarchical category support, Copyright 
 * Dave Aiello from Six Apart and later After6 Services, who did a lot of work on subtle hierarchical category management issues.
 * Aaron Bailey from 601am, and
 * David Phillips from Six Apart and later 601am, who created some additional Reblog documentation.
+* Maarten Schenk from Six Apart, YesItCanBe, Endevver, etc., for patches that make Reblog compatible with MT 5.
