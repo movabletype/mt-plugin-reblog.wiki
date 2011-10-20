@@ -3,4 +3,5 @@ Reblog is a Movable Type plugin that parses Atom and RSS feeds and transforms fe
 [Dependencies](https://github.com/movabletype/mt-plugin-reblog/wiki/Dependencies/)  
 [Installation](https://github.com/movabletype/mt-plugin-reblog/wiki/Installation)  
 [Configuration](https://github.com/movabletype/mt-plugin-reblog/wiki/Configuration)  
+[Template Tags](https://github.com/movabletype/mt-plugin-reblog/wiki/Template-Tags)  
 [Credits](https://github.com/movabletype/mt-plugin-reblog/wiki/Credits)
