@@ -3,7 +3,7 @@ Once installed, this plugin appears under the Manage menu in each blog in two pl
 Manage > Reblog  
 Manage > Sourcefeeds
 
-# Setup
+## Setup
 
 Set up the Reblog settings found under Manage > Reblog:
 
