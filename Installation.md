@@ -1,0 +1,1 @@
+After downloading this package, upload the entire reblog directory within the plugins directory of this distribution to the corresponding plugins directory within the Movable Type installation directory.
