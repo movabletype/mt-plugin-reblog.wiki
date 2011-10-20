@@ -1,0 +1,1 @@
+Reblog is the Movable Type implementation of the [reBlog specification](http://www.reblog.org/) initially created by the [Eyebeam Art + Technology Center](http://www.eyebeam.org/) and [Stamen Design](http://www.stamen.com/).
