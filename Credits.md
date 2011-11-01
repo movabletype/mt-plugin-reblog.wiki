@@ -13,7 +13,8 @@ Enhancements to update frequencies and hierarchical category support, Copyright 
 * Members of the Movable Type Community who contributed code to this plugin over the years.  We'd like to recognize individuals who have made significant contributions, but we need help identifying them.
 * Finn Smith from Six Apart, who migrated this and other Movable Type plugins published by Six Apart to Github.
 * David Raynes from Six Apart, who among other things worked on a related project, a Movable Type testing framework known as MT::Test.
-* Dave Aiello from Six Apart and later After6 Services, who did a lot of work on subtle hierarchical category management issues.
+* Steve Cook from Six Apart, whose [work on reblog for Movable Type goes back beyond 2007](http://www.sixapart.com/blog/2007/11/welcome-ginevra-and-steve.html).  
+* Dave Aiello from Six Apart and later After6 Services, who did a lot of work on subtle hierarchical category management issues, see the commits for [Reblog 2.3](https://github.com/movabletype/mt-plugin-reblog/commit/6736c16d77bc2ce57fe9e49bfcc046ae7889b11e) and [Reblog 2.2](https://github.com/movabletype/mt-plugin-reblog/commit/77ecaac82c4b954f5b049a358634c0d1bd7f25a2).
 * Aaron Bailey from 601am, and
-* David Phillips from Six Apart and later 601am, who created some additional Reblog documentation.
+* David Phillips from Six Apart and later 601am, who created additional Reblog documentation that has been incorporated into this Wiki.
 * Maarten Schenk from Six Apart, YesItCanBe, Endevver, etc., for patches that make Reblog compatible with MT 5.
