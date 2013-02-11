@@ -4,9 +4,9 @@ This plugin is licensed under version 2 of the GNU General Public License.
 
 # Copyright
 
-Copyright © 2007 - 2012, Six Apart Ltd.  All Rights Reserved.
+Copyright © 2007 - 2013, Six Apart Ltd.  All Rights Reserved.
 
-Enhancements to update frequencies and hierarchical category support, Copyright © 2011, After6 Services LLC.  All Rights Reserved.
+Enhancements to update frequencies, hierarchical category support, and additional documentation, Copyright © 2011-2013, After6 Services LLC.  All Rights Reserved.
 
 Additional documentation contained in the Wiki, Copyright © 2011-2012, 601am LLC.  All Rights Reserved.
 
