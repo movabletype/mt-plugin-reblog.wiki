@@ -21,5 +21,6 @@ Additional documentation contained in the Wiki, Copyright © 2011-2012, 601am LL
 * Aaron Bailey from 601am, and
 * David Phillips from Six Apart and later 601am, who created additional Reblog documentation that has been incorporated into this Wiki.
 * Maarten Schenk from Six Apart, YesItCanBe, Endevver, etc., for patches that make Reblog compatible with MT 5.
+* Shmuel Fomberg from Six Apart, solved the problems with entry duplication in Movable Type 5.x and recoded the part of Reblog that depended upon the deprecated switch statement.
 
 The Reblog concept was initially developed at [Reblog.org](http://reblog.org/) by the [Eyebeam Art and Technology Center](http://www.eyebeam.org), [Stamen Design](http://stamen.com), and other contributors.
